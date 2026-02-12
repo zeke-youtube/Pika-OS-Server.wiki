@@ -22,10 +22,10 @@ Optional:
 
 ## 📦 Installation
 
-1. Clone or download the repository:
+1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/pikaos-server.git
-   cd pikaos-server
+   git clone https://github.com/zeke-youtube/Pika-OS-Server/
+   cd Pika-OS-Server
    ```
 
 2. (Optional) Create a virtual environment:
